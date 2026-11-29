@@ -2,7 +2,8 @@
 
 Akta is a legal research and drafting platform for lawyers in Serbia. This plugin connects
 Claude to Akta, so you can search Serbian case law, read Serbian statutes and review your own
-Akta matters without leaving Claude.
+Akta matters without leaving Claude. It is built for licensed lawyers and does not give legal
+advice: a lawyer must review every answer before it is used.
 
 ## What it does
 
@@ -27,7 +28,9 @@ claude plugin marketplace add Scuti-IT/akta-plugins
 claude plugin install akta@akta-marketplace
 ```
 
-Then run `/mcp` in Claude Code and sign in to the `akta` server.
+Then run `/mcp` in Claude Code and sign in to the `plugin:akta:akta` server. If you added
+Akta's server to Claude Code by hand earlier, Claude Code keeps that one and hides the
+plugin's copy; remove the manual entry to use the plugin's.
 
 ## What is inside
 
@@ -48,9 +51,12 @@ Then run `/mcp` in Claude Code and sign in to the `akta` server.
 
 ## Example prompts
 
-- „Kako sudovi u Srbiji tumače naknadu nematerijalne štete zbog povrede ugleda?"
-- „Šta kaže član 179 Zakona o radu?"
-- „Pregledaj moj predmet protiv osiguranja i navedi rokove iz beleški."
+- „Kako sudovi u Srbiji tumače naknadu nematerijalne štete zbog povrede ugleda i časti?"
+  (How do Serbian courts treat compensation for non-material damage for injury to reputation
+  and honour?)
+- „Šta kaže član 179 Zakona o radu?" (What does Article 179 of the Labour Law say?)
+- „Pregledaj moj predmet Test zakup i navedi rokove iz beleški." (Review my matter „Test
+  zakup" and list the deadlines from its notes.)
 
 ## Support and policies
 
