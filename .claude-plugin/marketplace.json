@@ -12,7 +12,7 @@
       "name": "akta",
       "displayName": "Akta",
       "description": "For lawyers in Serbia: Serbian case law, statutes and your own Akta matters inside Claude. Search and read decisions of Serbian courts, check an article of a Serbian statute, and review the matters and documents in your Akta account. Read only. Requires an Akta account. Not legal advice: a lawyer must review every answer against the cited sources.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "./plugins/akta-claude",
       "author": {
         "name": "Akta",

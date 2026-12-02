@@ -17,9 +17,42 @@ Everything is read only. The plugin writes nothing to your Akta account.
 
 ## What you need
 
-An Akta account. The first time Claude uses an Akta tool, it asks you to sign in to Akta and
-approve the connection. You can see and revoke connections at any time in Akta, under
-Settings → Povezane aplikacije. What your account can do depends on your Akta plan.
+An Akta account with an active seat (a lawyer's licence). What your account can do depends on
+your Akta plan.
+
+## Connect in Claude (claude.ai, Claude Desktop)
+
+1. Settings → Connectors → **Add custom connector**.
+2. Name: `Akta`. URL: `https://mcp.akta.rs/mcp`.
+3. Sign in to Akta and approve the connection.
+4. Confirm the connection with a one-time code (see below).
+
+## Connect in ChatGPT
+
+1. Settings → Apps & Connectors → **Create** (developer mode may need to be on).
+2. Name: `Akta`. URL: `https://mcp.akta.rs/mcp`. Authentication: OAuth.
+3. Sign in to Akta and approve the connection.
+4. Confirm the connection with a one-time code (see below).
+
+## Confirm the connection with a one-time code
+
+The first time you ask something that needs Akta, the answer shows a six-digit code instead of
+results. Open Akta → Settings → **Povezane aplikacije**, enter the code next to the new
+connection and confirm it, then ask again. You do this once per connection, within 30 minutes of
+connecting. The code makes sure the connection was started by you, in your own Claude or
+ChatGPT.
+
+You can see and revoke your connections at any time on the same page. A revoked connection
+stops working at once; connect again to get a new one.
+
+## If something does not work
+
+- **The code was not entered within 30 minutes:** the connection is cut. Connect Akta again and
+  confirm the new connection with its code.
+- **Akta refuses the connection after you sign in:** your account has no active seat. Contact
+  your firm's Akta administrator or podrska@akta.rs.
+- **Two connections from the same app:** reconnecting creates a new connection. Revoke the old
+  one in Povezane aplikacije.
 
 ## Install in Claude Code
 
