@@ -39,7 +39,7 @@ your Akta plan.
 The first time you ask something that needs Akta, the answer shows a six-digit code instead of
 results. Open Akta → Settings → **Povezane aplikacije**, enter the code next to the new
 connection and confirm it, then ask again. You do this once per connection, within 30 minutes of
-connecting. The code makes sure the connection was started by you, in your own Claude or
+the first answer that shows the code; five wrong codes cut the connection. The code makes sure the connection was started by you, in your own Claude or
 ChatGPT.
 
 You can see and revoke your connections at any time on the same page. A revoked connection
@@ -47,7 +47,7 @@ stops working at once; connect again to get a new one.
 
 ## If something does not work
 
-- **The code was not entered within 30 minutes:** the connection is cut. Connect Akta again and
+- **The code was not entered within 30 minutes of the first answer that showed it:** the connection is cut. Connect Akta again and
   confirm the new connection with its code.
 - **Akta refuses the connection after you sign in:** your account has no active seat. Contact
   your firm's Akta administrator or podrska@akta.rs.
