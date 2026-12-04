@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "akta",
   "displayName": "Akta",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "For lawyers in Serbia: Serbian case law, statutes and your own Akta matters inside Claude. Search and read decisions of Serbian courts, check an article of a Serbian statute, and review the matters and documents in your Akta account. Read only. Requires an Akta account. Not legal advice: a lawyer must review every answer against the cited sources.",
   "author": {
     "name": "Akta",
@@ -10,7 +10,7 @@
     "url": "https://akta.rs"
   },
   "homepage": "https://akta.rs",
-  "documentationUrl": "https://github.com/Scuti-IT/akta-plugins#readme",
+  "documentationUrl": "https://akta.rs/povezane-aplikacije",
   "supportUrl": "mailto:podrska@akta.rs",
   "repository": "https://github.com/Scuti-IT/akta-plugins",
   "license": "MIT",
